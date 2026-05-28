@@ -1,0 +1,10 @@
+{
+  "name": "@pakakas/markzero-toon",
+  "version": "1.0.0",
+  "description": "Convert MarkZero notation to TOON (Tree Oriented Object Notation)",
+  "main": "markzero-toon.ts",
+  "bin": {
+    "markzero-toon": "markzero-toon.ts"
+  },
+  "license": "ISC"
+}
